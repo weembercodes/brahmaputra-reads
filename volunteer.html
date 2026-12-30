@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volunteer | Brahmaputra Reads (concept)</title>
+<meta name="description" content="Volunteer with a fictional reading charity in Assam: reading buddies, book boat crew, story recorders, book sorters and illustrators. Concept website by Ember Codes.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1C1B19">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/bowlby.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/courier.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/courier-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="concept-bar" style="margin:0">Concept website: Brahmaputra Reads is not a real charity. Please do not send money or books.</p>
+<header class="site-head"><div class="wrap head-in">
+  <a class="logo" href="index.html" aria-label="Brahmaputra Reads, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" width="240" height="56" role="img" aria-label="Brahmaputra Reads"><path d="M6 30 L24 24 L42 30 L40 40 H8Z" fill="#FFD23F" stroke="#F3EEE2" stroke-width="2" stroke-linejoin="round"/><path d="M24 24 V40" stroke="#F3EEE2" stroke-width="2"/><path d="M14 28 v-12 l10 6 M34 28 v-12 l-10 6" fill="none" stroke="#F05A9C" stroke-width="2.5" stroke-linejoin="round"/><path d="M2 46 q6 -5 12 0 t12 0 t12 0 t12 0" fill="none" stroke="#6FA0FF" stroke-width="2.5" stroke-linecap="round"/><text x="56" y="27" font-family="Bowlby One, Arial Black, sans-serif" font-size="19" fill="#F3EEE2" textLength="180" lengthAdjust="spacingAndGlyphs">BRAHMAPUTRA</text><text x="57" y="49" font-family="Bowlby One, Arial Black, sans-serif" font-size="19" fill="#FFD23F" textLength="70" lengthAdjust="spacingAndGlyphs">READS</text><text x="134" y="47" font-family="Courier Prime, Courier New, monospace" font-weight="700" font-size="10" fill="#F3EEE2" textLength="102" lengthAdjust="spacingAndGlyphs">books on the river</text></svg>
+</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Main"><a href="programmes.html">What we do</a><a href="stories.html">Stories</a><a href="book-drive.html">Book drive</a><a href="transparency.html">Our money</a><a href="volunteer.html" aria-current=page>Volunteer</a><a class="cta" href="give.html">Give</a></nav>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="wrap"><p class="stamp">Volunteer</p><h1>Come and <span class="sr-only">READ</span><span class="cut" aria-hidden="true"><span>R</span><span>E</span><span>A</span><span>D</span></span></h1><p class="lead">Tell us your languages and when you are free. The roles that fit you light up as you go.</p></div></section>
+<div class="wrap vol"><div><form class="form-card" id="vol" novalidate>
+  <fieldset><legend>Languages you read aloud in</legend><div class="chips"><label><input type="checkbox" name="lang" value="Assamese"><span>Assamese</span></label><label><input type="checkbox" name="lang" value="Bengali"><span>Bengali</span></label><label><input type="checkbox" name="lang" value="Mising"><span>Mising</span></label><label><input type="checkbox" name="lang" value="Bodo"><span>Bodo</span></label><label><input type="checkbox" name="lang" value="Hindi"><span>Hindi</span></label><label><input type="checkbox" name="lang" value="English"><span>English</span></label></div></fieldset>
+  <fieldset><legend>When are you free?</legend><div class="chips"><label><input type="checkbox" name="when" value="weekdays"><span>Weekdays</span></label><label><input type="checkbox" name="when" value="weekends"><span>Weekends</span></label><label><input type="checkbox" name="when" value="remote"><span>From home</span></label></div></fieldset>
+  <div class="grid2"><label class="field"><span>Name</span><input name="name" autocomplete="name" aria-describedby="v-name-err"><span class="err" id="v-name-err"></span></label>
+  <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" aria-describedby="v-email-err"><span class="err" id="v-email-err"></span></label>
+  <label class="field"><span>Town</span><input name="town" autocomplete="address-level2"></label><label class="field"><span>Age group</span><select name="age"><option>18–25</option><option>26–40</option><option>41–60</option><option>Over 60</option><option value="minor">Under 18</option></select></label></div>
+  <p class="warn" id="minor" hidden>Under 18? You are welcome as a story recorder or book sorter, with a parent's written consent.</p>
+  <button class="btn" type="submit">Sign me up</button><p style="font-size:14px;margin:12px 0 0;font-weight:700">This concept site sends nothing.</p></form>
+  <div class="ok-card" id="vol-ok" hidden tabindex="-1"><h2></h2><p></p></div></div>
+<div><h2 style="font-size:30px;margin:0 0 6px">Roles</h2><p class="muted" id="match-line" aria-live="polite" style="font-size:15px">Pick a language and a time to see your matches.</p><div class="roles"><article class="role" data-role="buddy" data-when="weekends" data-langs="Assamese Bengali"><h3>Reading buddy</h3><p>Read with a small group every Saturday at a community centre in Guwahati or Jorhat.</p><p style="margin-top:6px;font-size:14px"><b>Where:</b> Guwahati, Jorhat · <b>Languages:</b> Assamese, Bengali</p><span class="tagm" hidden>Good match</span></article><article class="role" data-role="boat" data-when="weekdays weekends" data-langs="Assamese Mising"><h3>Book boat crew</h3><p>Two days a month on the boat from Majuli or Dhemaji: lending, reading aloud, fixing books.</p><p style="margin-top:6px;font-size:14px"><b>Where:</b> Majuli, Dhemaji · <b>Languages:</b> Assamese, Mising</p><span class="tagm" hidden>Good match</span></article><article class="role" data-role="voice" data-when="remote" data-langs="Assamese Bengali Mising Bodo Hindi English"><h3>Story recorder</h3><p>Record picture books as audio stories from home, for children who are just starting to read.</p><p style="margin-top:6px;font-size:14px"><b>Where:</b> From anywhere · <b>Languages:</b> Assamese, Bengali, Mising, Bodo, Hindi, English</p><span class="tagm" hidden>Good match</span></article><article class="role" data-role="sort" data-when="weekends" data-langs="Assamese Bengali Hindi English"><h3>Book sorter</h3><p>Sort, level and label donated books at our Guwahati store on Saturday mornings.</p><p style="margin-top:6px;font-size:14px"><b>Where:</b> Guwahati · <b>Languages:</b> Assamese, Bengali, Hindi, English</p><span class="tagm" hidden>Good match</span></article><article class="role" data-role="draw" data-when="remote" data-langs="Mising Bodo Assamese English"><h3>Illustrator</h3><p>Draw covers and pictures for the short books we write in Mising and Bodo.</p><p style="margin-top:6px;font-size:14px"><b>Where:</b> From anywhere · <b>Languages:</b> Mising, Bodo, Assamese, English</p><span class="tagm" hidden>Good match</span></article></div></div></div>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <div class="foot-top"><h2>Every child on the river, reading.</h2><a class="btn btn-y" href="volunteer.html">Join us</a></div>
+  <div class="foot-grid">
+    <div><p class="foot-h">Brahmaputra Reads</p><p>Books, boats and reading camps for children on the river islands and riverbanks of Assam.</p></div>
+    <div><p class="foot-h">The work</p><ul><li><a href="programmes.html">Programmes</a></li><li><a href="stories.html">Stories from the river</a></li><li><a href="transparency.html">Where the money goes</a></li></ul></div>
+    <div><p class="foot-h">Help</p><ul><li><a href="volunteer.html">Volunteer</a></li><li><a href="book-drive.html">Book drive</a></li><li><a href="give.html">How giving works</a></li><li><a href="credits.html">Photo credits</a></li></ul></div>
+    <div><p class="foot-h">Write</p><ul><li><a href="mailto:hello@brahmaputrareads.com">hello@brahmaputrareads.com</a></li><li>+91 94350 87162</li><li>Ganeshguri, Guwahati</li></ul></div>
+  </div>
+  <div class="concept"><span>Concept website designed by <a href="https://embercodes.com/?utm_source=concept-site&utm_medium=referral&utm_campaign=brahmaputra-reads">Ember Codes</a>. Brahmaputra Reads is not a real charity; programmes, figures, people, stories and contact details are samples. It accepts no donations.</span><span>&copy; 2026 Ember Codes</span></div>
+</div></footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
